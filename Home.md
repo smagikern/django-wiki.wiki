@@ -1,0 +1,1 @@
+![](https://www.google.ru/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0CAUQjhw&url=http%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AF_icon.svg&ei=ymYMVdjVLuWvygPVmILQDQ&bvm=bv.89060397,d.bGQ&psig=AFQjCNEysH8rlT7IEMJ0sfXL9r9c1f55qQ&ust=1426962498088288)Welcome to the django-wiki wiki!
